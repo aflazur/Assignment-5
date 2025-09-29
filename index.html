@@ -13,13 +13,13 @@
 
 <body class="container mx-auto">
     <header>
-        <div class="navbar bg-[#FFFFFF] shadow-sm">
+        <div class="navbar bg-[#FFFFFF] shadow-sm mt-[20px]">
             <div class="flex-1">
                 <div class="flex"><img class="w-8 h-8 mt-1" src="assets/logo.png" alt="">
                     <a class="btn btn-ghost text-xl">Dev<span class="font-bold">Board</span></a>
                 </div>
             </div>
-            <div class="flex items-center gap-[38px ]">
+            <div class="flex items-center gap-[38px]">
                 <div class="dropdown dropdown-end">
                     <div class="flex items-center bg-[#F4F7FF] px-3 py-2 rounded-full my-[18px] gap-2">
                         <img class=" w-6 h-6" src="assets/checkbox.png" alt="">
@@ -34,50 +34,156 @@
         </div>
     </header>
     <main class="container mx-auto">
-        <div>
+        <div class="flex justify-around mt-[44px]">
             <div>
-                <div class="flex gap-6">
-                    <!-- card-1 -->
-                    <div class="card card-side shadow-sm bg-[#F4F7FF] items-center w-[263px] h-[128px] p-[32px]">
+                <div>
+                    <div class="flex gap-6 pb-[32px] border-b border-dashed mb-[32px]">
+                        <!-- card-1 -->
+                        <div class="card card-side shadow-sm bg-[#F4F7FF] items-center w-[263px] h-[128px] p-[32px]">
 
-                        <div class=" flex w-[64px] h-[64px] rounded-full  bg-[#FFFFFF] justify-center items-center">
-                            <img class="  w-[28px] h-[28px]" src="assets/checkbox.png" alt="Movie" />
+                            <div class=" flex w-[64px] h-[64px] rounded-full  bg-[#FFFFFF] justify-center items-center">
+                                <img class="  w-[28px] h-[28px]" src="assets/checkbox.png" alt="Movie" />
+                            </div>
+
+                            <div class="card-body">
+                                <h2 class="font-normal">Task Assigned</h2>
+                                <p class=" text-xl font-bold">05</p>
+                            </div>
                         </div>
+                        <!-- card-2 -->
+                        <div
+                            class="card card-side shadow-sm bg-gradient-to-r from-[#3752FD] via-[#6C7FFA] to-[#9BA8F8] ... items-center w-[524px] h-[128px] p-[32px]">
 
+                            <div class=" flex w-[64px] h-[64px] rounded-full  justify-center items-center">
+                                <img class="  w-[56px] h-[64px]" src="assets/board.png" alt="Movie" />
+                            </div>
+
+                            <div class="card-body">
+                                <p class=" text-2xl font-medium text-[#FFFFFF]">Discover Something New Today!</p>
+                            </div>
+                        </div>
+                        <!-- card-3 -->
+                        <div class="card card-side shadow-sm bg-[#F4F7FF] items-center w-[263px] h-[128px] p-[32px]">
+
+                            <div class=" flex w-[64px] h-[64px] rounded-full  bg-[#FFFFFF] justify-center items-center">
+                                <img class="  w-[28px] h-[28px]" src="assets/calender.png" alt="Movie" />
+                            </div>
+
+                            <div class="card-body">
+                                <p class="font-bold"><span class="font-normal">Wed ,</span>
+                                    Jul 28 2025 </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-3 gap-[36px]">
+                    <!-- card-1 -->
+                    <div class="card card-border bg-[#F4F7FF] w-[342px] h-[317px] rounded-2xl ">
                         <div class="card-body">
-                            <h2 class="font-normal">Task Assigned</h2>
-                            <p class=" text-xl font-bold">05</p>
+                            <p class="bg-[#FFFFFF] w-[114px] text-center rounded-lg py-2 px-4 mb-4">ShopEase</p>
+                            <h2 class="card-title mb-4">Fix Mobile Button Issue </h2>
+                            <p class="bg-[#FFFFFF] rounded-lg p-4 w-[294px] h-[92px] overflow-y-auto mb-4">Debug using
+                                Chrome DevTools, check for overlapping elements, and ensure onClick works
+                                properly
+                                and ensure onClick works properly
+                            </p>
+                            <div class="card-actions justify-end">
+                                <p>Deadline <br> <span class="font-semibold">21 March 2025</span></p>
+                                <button class="btn btn-primary bg-[#3752FD] w-[135px] h-[44px]">Completed</button>
+                            </div>
                         </div>
                     </div>
                     <!-- card-2 -->
-                    <div
-                        class="card card-side shadow-sm bg-gradient-to-r from-[#3752FD] via-[#6C7FFA] to-[#9BA8F8] ... items-center w-[524px] h-[128px] p-[32px]">
-
-                        <div class=" flex w-[64px] h-[64px] rounded-full  justify-center items-center">
-                            <img class="  w-[56px] h-[64px]" src="assets/board.png" alt="Movie" />
-                        </div>
-
+                    <div class="card card-border bg-[#F4F7FF] w-[342px] h-[317px] rounded-2xl ">
                         <div class="card-body">
-                            <p class=" text-2xl font-medium text-[#FFFFFF]">Discover Something New Today!</p>
+                            <p class="bg-[#FFFFFF] w-[114px] text-center rounded-lg py-2 px-4 mb-4">CloudSync</p>
+                            <h2 class="card-title mb-4">Add Dark Mode </h2>
+                            <p class="bg-[#FFFFFF] rounded-lg p-4 w-[294px] h-[92px] overflow-y-auto mb-4">Store the
+                                user's
+                                preference in localStorage, update CSS variables dynamically, and apply a smooth
+                                transition
+                                effect.
+                            </p>
+                            <div class="card-actions justify-end">
+                                <p>Deadline <br> <span class="font-semibold">21 March 2025</span></p>
+                                <button class="btn btn-primary bg-[#3752FD] w-[135px] h-[44px]">Completed</button>
+                            </div>
                         </div>
                     </div>
                     <!-- card-3 -->
-                    <div class="card card-side shadow-sm bg-[#F4F7FF] items-center w-[263px] h-[128px] p-[32px]">
-
-                        <div class=" flex w-[64px] h-[64px] rounded-full  bg-[#FFFFFF] justify-center items-center">
-                            <img class="  w-[28px] h-[28px]" src="assets/calender.png" alt="Movie" />
-                        </div>
-
+                    <div class="card card-border bg-[#F4F7FF] w-[342px] h-[317px] rounded-2xl ">
                         <div class="card-body">
-                            <p class="font-bold"><span class="font-normal">Wed ,</span>
-                                Jul 28 2025 </p>
+                            <p class="bg-[#FFFFFF] w-[114px] text-center rounded-lg py-2 px-4 mb-4">SwiftPay</p>
+                            <h2 class="card-title mb-4">Optimize Home page </h2>
+                            <p class="bg-[#FFFFFF] rounded-lg p-4 w-[294px] h-[92px] overflow-y-auto mb-4">Debug using
+                                Chrome DevTools, check for overlapping elements, and ensure onClick works
+                                properly
+                                and ensure onClick works properly
+                            </p>
+                            <div class="card-actions justify-end">
+                                <p>Deadline <br> <span class="font-semibold">21 March 2025</span></p>
+                                <button class="btn btn-primary bg-[#3752FD] w-[135px] h-[44px]">Completed</button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- card-4 -->
+                    <div class="card card-border bg-[#F4F7FF] w-[342px] h-[317px] rounded-2xl ">
+                        <div class="card-body">
+                            <p class="bg-[#FFFFFF] w-[114px] text-center rounded-lg py-2 px-4 mb-4">Meta</p>
+                            <h2 class="card-title mb-4">Add new emoji 🤲</h2>
+                            <p class="bg-[#FFFFFF] rounded-lg p-4 w-[294px] h-[92px] overflow-y-auto mb-4">Debug using
+                                Chrome DevTools, check for overlapping elements, and ensure onClick works
+                                properly
+                                and ensure onClick works properly
+                            </p>
+                            <div class="card-actions justify-end">
+                                <p>Deadline <br> <span class="font-semibold">21 March 2025</span></p>
+                                <button class="btn btn-primary bg-[#3752FD] w-[135px] h-[44px]">Completed</button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- card-5 -->
+                    <div class="card card-border bg-[#F4F7FF] w-[342px] h-[317px] rounded-2xl ">
+                        <div class="card-body">
+                            <p class="bg-[#FFFFFF] w-[114px] text-center rounded-lg py-2 px-4 mb-4">Google LLC</p>
+                            <h2 class="card-title mb-4">Integrate OpenAI API </h2>
+                            <p class="bg-[#FFFFFF] rounded-lg p-4 w-[294px] h-[92px] overflow-y-auto mb-4">Debug using
+                                Chrome DevTools, check for overlapping elements, and ensure onClick works
+                                properly
+                                and ensure onClick works properly
+                            </p>
+                            <div class="card-actions justify-end">
+                                <p>Deadline <br> <span class="font-semibold">21 March 2025</span></p>
+                                <button class="btn btn-primary bg-[#3752FD] w-[135px] h-[44px]">Completed</button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- card-6 -->
+                    <div class="card card-border bg-[#F4F7FF] w-[342px] h-[317px] rounded-2xl ">
+                        <div class="card-body">
+                            <p class="bg-[#FFFFFF] w-[114px] text-center rounded-lg py-2 px-4 mb-4">Glassdoar</p>
+                            <h2 class="card-title mb-4">Improve Job searching </h2>
+                            <p class="bg-[#FFFFFF] rounded-lg p-4 w-[294px] h-[92px] overflow-y-auto mb-4">Debug using
+                                Chrome DevTools, check for overlapping elements, and ensure onClick works
+                                properly
+                                and ensure onClick works properly
+                            </p>
+                            <div class="card-actions justify-end">
+                                <p>Deadline <br> <span class="font-semibold">21 March 2025</span></p>
+                                <button class="btn btn-primary bg-[#3752FD] w-[135px] h-[44px]">Completed</button>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
 
             <div>
-
+                <div class="flex gap-[17px] mb-[15px]">
+                    <img src="assets/activity.png" alt="">
+                    <h4 class="text-xl font-medium">Activity Log</h4>
+                </div>
+                <button class="btn btn-primary bg-[#3752FD] w-[135px] h-[44px]">Clear History</button>
             </div>
         </div>
 
