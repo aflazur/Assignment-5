@@ -23,12 +23,12 @@
                 <div class="dropdown dropdown-end">
                     <div class="flex items-center bg-[#F4F7FF] px-3 py-2 rounded-full my-[18px] gap-2">
                         <img class=" w-6 h-6" src="assets/checkbox.png" alt="">
-                        <h3 class="font-semibold">23</h3>
+                        <p id="navCount" class="font-bold">23</p>
                     </div>
                 </div>
                 <div class="dropdown dropdown-end">
-                    <button class="p-2 rounded-full bg-[#F4F7FF]"> <img class="w-8 h-8" src="assets/theme-btn.png"
-                            alt=""></button>
+                    <button class="p-2 rounded-full bg-[#F4F7FF]"> <img id="themeBtn" class="w-8 h-8"
+                            src="assets/theme-btn.png" alt=""></button>
                 </div>
             </div>
         </div>
@@ -47,7 +47,7 @@
 
                             <div class="card-body">
                                 <h2 class="font-normal">Task Assigned</h2>
-                                <p class=" text-xl font-bold">05</p>
+                                <p id="taskAssigned" class=" text-xl font-bold">6</p>
                             </div>
                         </div>
                         <!-- card-2 -->
@@ -59,7 +59,8 @@
                             </div>
 
                             <div class="card-body">
-                                <p class=" text-2xl font-medium text-[#FFFFFF]">Discover Something New Today!</p>
+                                <p id="discover-btn" class=" text-2xl font-medium text-[#FFFFFF]">Discover Something New
+                                    Today!</p>
                             </div>
                         </div>
                         <!-- card-3 -->
@@ -70,8 +71,7 @@
                             </div>
 
                             <div class="card-body">
-                                <p class="font-bold"><span class="font-normal">Wed ,</span>
-                                    Jul 28 2025 </p>
+                                <p id="date" class="font-bold"><span class="font-normal"></p>
                             </div>
                         </div>
                     </div>
@@ -82,7 +82,7 @@
                     <div class="card card-border bg-[#F4F7FF] w-[342px] h-[317px] rounded-2xl ">
                         <div class="card-body">
                             <p class="bg-[#FFFFFF] w-[114px] text-center rounded-lg py-2 px-4 mb-4">ShopEase</p>
-                            <h2 class="card-title mb-4">Fix Mobile Button Issue </h2>
+                            <h2 class="title card-title mb-4">Fix Mobile Button Issue </h2>
                             <p class="bg-[#FFFFFF] rounded-lg p-4 w-[294px] h-[92px] overflow-y-auto mb-4">Debug using
                                 Chrome DevTools, check for overlapping elements, and ensure onClick works
                                 properly
@@ -90,7 +90,8 @@
                             </p>
                             <div class="card-actions justify-end">
                                 <p>Deadline <br> <span class="font-semibold">21 March 2025</span></p>
-                                <button class="btn btn-primary bg-[#3752FD] w-[135px] h-[44px]">Completed</button>
+                                <button
+                                    class=" completed-btn btn btn-primary bg-[#3752FD] w-[135px] h-[44px]">Completed</button>
                             </div>
                         </div>
                     </div>
@@ -107,7 +108,8 @@
                             </p>
                             <div class="card-actions justify-end">
                                 <p>Deadline <br> <span class="font-semibold">21 March 2025</span></p>
-                                <button class="btn btn-primary bg-[#3752FD] w-[135px] h-[44px]">Completed</button>
+                                <button
+                                    class="completed-btn btn btn-primary bg-[#3752FD] w-[135px] h-[44px]">Completed</button>
                             </div>
                         </div>
                     </div>
@@ -123,7 +125,8 @@
                             </p>
                             <div class="card-actions justify-end">
                                 <p>Deadline <br> <span class="font-semibold">21 March 2025</span></p>
-                                <button class="btn btn-primary bg-[#3752FD] w-[135px] h-[44px]">Completed</button>
+                                <button
+                                    class=" completed-btn btn btn-primary bg-[#3752FD] w-[135px] h-[44px]">Completed</button>
                             </div>
                         </div>
                     </div>
@@ -139,7 +142,8 @@
                             </p>
                             <div class="card-actions justify-end">
                                 <p>Deadline <br> <span class="font-semibold">21 March 2025</span></p>
-                                <button class="btn btn-primary bg-[#3752FD] w-[135px] h-[44px]">Completed</button>
+                                <button
+                                    class="completed-btn btn btn-primary bg-[#3752FD] w-[135px] h-[44px]">Completed</button>
                             </div>
                         </div>
                     </div>
@@ -155,7 +159,8 @@
                             </p>
                             <div class="card-actions justify-end">
                                 <p>Deadline <br> <span class="font-semibold">21 March 2025</span></p>
-                                <button class="btn btn-primary bg-[#3752FD] w-[135px] h-[44px]">Completed</button>
+                                <button
+                                    class=" completed-btn btn btn-primary bg-[#3752FD] w-[135px] h-[44px]">Completed</button>
                             </div>
                         </div>
                     </div>
@@ -171,23 +176,37 @@
                             </p>
                             <div class="card-actions justify-end">
                                 <p>Deadline <br> <span class="font-semibold">21 March 2025</span></p>
-                                <button class="btn btn-primary bg-[#3752FD] w-[135px] h-[44px]">Completed</button>
+                                <button
+                                    class="completed-btn btn btn-primary bg-[#3752FD] w-[135px] h-[44px]">Completed</button>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <div>
-                <div class="flex gap-[17px] mb-[15px]">
-                    <img src="assets/activity.png" alt="">
-                    <h4 class="text-xl font-medium">Activity Log</h4>
+            <div class="gap-[17px] mb-[15px] ">
+                <div class="flex flex-col items-center">
+                    <div class="flex gap-[17px] mb-[15px]">
+                        <img src="assets/activity.png" alt="">
+                        <h4 class="text-xl font-medium">Activity Log</h4>
+                    </div>
+                    <button id="clearBtn" class="btn btn-primary bg-[#3752FD] w-[135px] h-[44px]">Clear History</button>
                 </div>
-                <button class="btn btn-primary bg-[#3752FD] w-[135px] h-[44px]">Clear History</button>
+
+                <div id="history" class=""></div>
             </div>
+
+        </div>
         </div>
 
     </main>
+
+    <script src="script/script.js"></script>
+    <script>
+        document.getElementById("discover-btn").addEventListener("click", function () {
+            window.location.href = "./question.html";
+        })
+    </script>
 </body>
 
 </html>
